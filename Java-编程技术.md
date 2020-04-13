@@ -13,6 +13,8 @@
 * [[第6周 异常处理|第6周教学-异常处理]]
 * [[第7周 继承和多态（补充）|第7周教学-继承和多态（补充）]]
 * [[第8周 抽象类和接口（补充）|第8周教学-抽象类和接口（补充）]]
+* [[第10周 对象的构造（补充）|第10周教学-对象的构造（补充）]]
+
 
 ### 实验大纲
 * [[第2周 开发环境、基本语法和数据类型|第2周实验--开发环境、基本语法和数据类型]]
@@ -30,7 +32,7 @@
 ### 参考教材：
 * Head First Java
 * Thinking in Java (可选)
-
+https://wizardforcel.gitbooks.io/thinking-in-java/content/
 ### 后端、前端和运维工程师需要掌握的技术：
 - [Step by step guide to becoming a modern backend developer](https://roadmap.sh/backend)
 - [Step by step guide to becoming a modern frontend developer](https://roadmap.sh/frontend)
